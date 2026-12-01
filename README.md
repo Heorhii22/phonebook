@@ -86,3 +86,4 @@ python -m mypy src tests
 ```bash
 deactivate
 ```
+Тестовая строка
