@@ -5,6 +5,7 @@ from phonebook.errors import StorageError
 
 
 def load_contacts(path: Path) -> dict[str, str]:
+    """Get contacts from contacts.json"""
     if not path.exists():
         return {}
 
